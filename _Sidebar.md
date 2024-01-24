@@ -1,3 +1,0 @@
-**Portada**
-
-*[Portada]
