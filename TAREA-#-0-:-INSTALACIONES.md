@@ -1,5 +1,5 @@
+* Docker Desktop
 * VirtualBox
-* Vagrant
 * Wireshark
 * Docker DEsktop
 * Python
