@@ -1,8 +1,8 @@
-VirtualBox
-Vagrant
-Wireshark
-Docker DEsktop
-Python
+* VirtualBox
+* Vagrant
+* Wireshark
+* Docker DEsktop
+* Python
 
 ![Captura de pantalla 2024-02-20 193729](https://github.com/DylanCK1024/DataSec24/assets/57720691/dd093345-d6cf-4d5f-bd2d-826693ebb23f)
 ![Captura de pantalla 2024-02-20 193744](https://github.com/DylanCK1024/DataSec24/assets/57720691/bc96f3f8-ee5a-4df1-b34c-47d3a0aeacc6)
