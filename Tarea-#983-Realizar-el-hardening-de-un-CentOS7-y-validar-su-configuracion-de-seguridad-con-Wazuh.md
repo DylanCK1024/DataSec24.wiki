@@ -1,0 +1,7 @@
+![Imagen de WhatsApp 2024-05-17 a las 01 16 12_eac51574](https://github.com/DylanCK1024/DataSec24/assets/57720691/e33ac82a-1b14-4e16-ab18-28d29fe094cd)
+![Imagen de WhatsApp 2024-05-17 a las 01 15 59_4034eb78](https://github.com/DylanCK1024/DataSec24/assets/57720691/95d66fcd-971a-4091-8baf-7224884eec1f)
+![Imagen de WhatsApp 2024-05-17 a las 01 10 23_eb61838c](https://github.com/DylanCK1024/DataSec24/assets/57720691/033d236b-3cb7-4f0c-a71a-e92574059eee)
+![Imagen de WhatsApp 2024-05-17 a las 01 05 55_d01d0d46](https://github.com/DylanCK1024/DataSec24/assets/57720691/86a345e5-9eca-4173-bc01-69d2f55e0a8a)
+![Imagen de WhatsApp 2024-05-17 a las 01 05 35_70370503](https://github.com/DylanCK1024/DataSec24/assets/57720691/2cae8649-2e1f-4934-b765-d203496e95f1)
+![Imagen de WhatsApp 2024-05-17 a las 01 05 21_4a257025](https://github.com/DylanCK1024/DataSec24/assets/57720691/09f60083-67a3-4851-a670-009eba37ac3e)
+![Imagen de WhatsApp 2024-05-17 a las 01 16 44_a5a5e922](https://github.com/DylanCK1024/DataSec24/assets/57720691/956c3cc0-349f-4688-b12c-bb7057b70b89)
